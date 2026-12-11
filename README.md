@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=87CEFA&center=true&vCenter=true&width=700&lines=I+love+kin+characters+with+my+problems" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&duration=3000&pause=1000&color=FF6B81&center=true&vCenter=true&width=700&lines=I+love+kin+characters+with+my+problems" />
 </p>
 
 ![My Image](https://raw.githubusercontent.com/daddyiscominghome/daddyiscominghome/main/7bd7140d2eee11148f5085c4c1d2c93a.jpg)
