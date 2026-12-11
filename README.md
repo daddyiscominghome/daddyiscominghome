@@ -11,7 +11,7 @@
     <text x="50%" y="35" text-anchor="middle" font-family="monospace" font-size="25">
       <tspan fill="#D9468D">She</tspan>
       <tspan fill="#174A8B"> / him</tspan>
-      <tspan fill="#14532D"> , romantic</tspan>
+      <tspan fill="#14532D"> • Aromantic</tspan>
     </text>
   </svg>
 </p>
