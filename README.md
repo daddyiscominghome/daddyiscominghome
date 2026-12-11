@@ -17,6 +17,9 @@
 </p>
 
 ![My Image](https://raw.githubusercontent.com/daddyiscominghome/daddyiscominghome/main/Untitled1894_20261211055544.png)
+![My Image](https://raw.githubusercontent.com/daddyiscominghome/daddyiscominghome/main/Untitled1899_20261211060423.png)
+
+
 <div align="center">
   <h1>
     <span style="color: #FF69B4;">paws at youฅ(˶ᵔ ᵕ ᵔ˶)ฅ</span>
