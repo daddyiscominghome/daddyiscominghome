@@ -7,9 +7,13 @@
 </p>
 
 <p align="center">
-  <span style="color:#D9468D;">She</span>/
-  <span style="color:#174A8B;">him</span>,
-  <span style="color:#14532D;">romantic</span>
+  <svg width="350" height="50" xmlns="http://www.w3.org/2000/svg">
+    <text x="50%" y="35" text-anchor="middle" font-family="monospace" font-size="25">
+      <tspan fill="#D9468D">She</tspan>
+      <tspan fill="#174A8B"> / him</tspan>
+      <tspan fill="#14532D"> , romantic</tspan>
+    </text>
+  </svg>
 </p>
 
 ![My Image](https://raw.githubusercontent.com/daddyiscominghome/daddyiscominghome/main/7bd7140d2eee11148f5085c4c1d2c93a.jpg)
